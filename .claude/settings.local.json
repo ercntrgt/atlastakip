@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(wc -l /Users/ercanturgut/Desktop/kitap-dagitim/src/actions/*.ts)",
+      "Bash(ls /Users/ercanturgut/Desktop/kitap-dagitim/.env*)",
+      "Bash(npx next:*)",
+      "Bash(npx supabase:*)",
+      "Bash(mkdir -p /Users/ercanturgut/Desktop/kitap-dagitim/src/app/\\\\\\(app\\\\\\)/okullar/\\\\[id\\\\]/duzenle)",
+      "Bash(mkdir -p /Users/ercanturgut/Desktop/kitap-dagitim/src/app/\\\\\\(app\\\\\\)/talepler/\\\\[id\\\\]/duzenle)",
+      "Bash(mkdir -p /Users/ercanturgut/Desktop/kitap-dagitim/src/app/\\\\\\(app\\\\\\)/urunler/\\\\[id\\\\]/duzenle)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
